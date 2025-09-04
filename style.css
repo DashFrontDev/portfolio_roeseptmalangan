@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --beige: #F3E2D4;
+  --purple: #C5B0CD;
+  --navy: #415E72;
+  --dark-blue: #17313E;
+  --inter-font: "Inter", sans-serif;
+  --monstserrat: "Montserrat", sans-serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--beige);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding:0 0 2em;
+}
+
+h2 {
+  color:var(--dark-blue);
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav ul {
+  display: flex;
+  height: 70px;
+  background: var(--navy);
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 2em 0 2em;
+  width: 100vw;
+}
+
+li {
+  list-style: none;
+}
+
+.logo{
+  margin-right: auto;
+  font-family: var(--monstserrat);
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color:var(--beige);
+  font-family: var(--monstserrat);
+  cursor: pointer;
+}
+
+#about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  padding:2em;
+  font-family: var(--inter-font);
+  font-weight: 650;
+}
+
+.about-me,.about-me-picture {
+  height: 50vh;
+}
+
+.about-me {
+  text-align: center;
+  line-height: 1.5;
+}
+
+img {
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#education {
+  min-height: 100vh;
+  width: 100%;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--inter-font);
+  font-weight: 650;
+}
+
+#education h2 {
+  margin: 2rem 0 2rem 0;
+}
+
+.my-table {
+  height: 300px;
+  max-width: 600px;
+  width: 80%;
+}
+
+.my-table td, .my-table th {
+  padding: 10px;
+}
+
+#skills {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+  font-family: var(--inter-font);
+  font-weight: 650;
+  line-height: 2;
+}
+
+#projects {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  line-height: 2;
+  font-family: var(--inter-font);
+  font-weight: 650;
+}
+
+iframe {
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#contact {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 2;
+  font-family: var(--inter-font);
+  font-weight: 650;
+}
+
+input[id="name"],input[id="email"]{
+  height: 45px;
+  border-radius: 10px;
+  padding:1.5em;
+}
+
+textarea {
+  height: 150px;
+  border-radius: 10px;
+  padding:1.5em;
+}
+
+input[type="submit"] {
+  height: 40px;
+  width: 120px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: var(--navy);
+  color: var(--beige);
+  border:2px solid var(--purple);
+  transition: background 0.2s color 0.2sborder 0.2s ease-in;
+}
+
+input[type="submit"]:hover {
+  background: var(--dark-blue);
+  color: var(--purple);
+  border: 2px solid #ffffff;
+}
+
+input {
+  font-family: var(--inter-font);
+  font-weight: 650;
+}
+
+footer {
+  color:var(--purple);
+  font-family: var(--monstserrat);
+  font-weight: 700;
+}
